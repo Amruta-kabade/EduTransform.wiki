@@ -6,13 +6,8 @@ The prototype is designed using the online Tool _Figma_.
 
 The screenshots of the designed UI for register/ login page is given below:
 
-![Sign In](https://github.com/Amruta-kabade/EduTransform/blob/main/signin.png)
+![Sign In](https://github.com/Amruta-kabade/EduTransform/blob/main/signin.png) ![Login](https://github.com/Amruta-kabade/EduTransform/blob/main/login.png)
 
-
-![Login](https://github.com/Amruta-kabade/EduTransform/blob/main/login.png)
-
-
-![Home page](https://github.com/Amruta-kabade/EduTransform/blob/main/interface.png)
 
 
 2) There are three important modules presented, once the student logs in to the application:
@@ -21,7 +16,10 @@ The screenshots of the designed UI for register/ login page is given below:
 * Tricky puzzles
 
 This is designed to invoke interest in students while teaching the courses through practical based approach and conducting brain teasing tricky puzzles, also giving them the opportunity to explore the co-curricular activities such as Culture,Sports, Dance, News, Music etc. Hence, giving importance to the overall development of the student as mentioned in NEP 2020.
+Home page:
 
+
+![Home page](https://github.com/Amruta-kabade/EduTransform/blob/main/interface.png)
 
 * Courses
 
