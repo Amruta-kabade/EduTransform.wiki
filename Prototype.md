@@ -6,9 +6,13 @@ The prototype is designed using the online Tool _Figma_.
 
 The screenshots of the designed UI for register/ login page is given below:
 
+![Sign In](https://github.com/Amruta-kabade/EduTransform/blob/main/signin.png)
 
 
+![Login](https://github.com/Amruta-kabade/EduTransform/blob/main/login.png)
 
+
+![Home page](https://github.com/Amruta-kabade/EduTransform/blob/main/interface.png)
 
 
 2) There are three important modules presented, once the student logs in to the application:
